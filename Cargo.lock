@@ -9,3 +9,19 @@ version = "0.1.0"
 [[package]]
 name = "hello_cargo"
 version = "0.1.0"
+
+[[package]]
+name = "p_1_hello_world"
+version = "0.1.0"
+
+[[package]]
+name = "p_2_variables"
+version = "0.1.0"
+
+[[package]]
+name = "p_3_control-flow"
+version = "0.1.0"
+
+[[package]]
+name = "p_4_shadowing"
+version = "0.1.0"
