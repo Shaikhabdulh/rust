@@ -1,5 +1,5 @@
 [workspace]
 members = [
-    "projects/hello_cargo",
-    "projects/guessing_game"
-]
+    "projects/P_1_hello_cargo",
+    "projects/P_2_guessing_game",
+    "projects/P_3_variables"]
