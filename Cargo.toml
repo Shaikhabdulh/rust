@@ -1,5 +1,11 @@
 [workspace]
 members = [
-    "projects/hello_cargo",
-    "projects/guessing_game"
-]
+    "projects/P_1_hello_cargo",
+    "projects/P_2_guessing_game",
+    "projects/P_3_variables",
+    "duke_university/rust_fundamentals/projects/p_1_hello_world",
+    "duke_university/rust_fundamentals/projects/p_2_variables",
+    "duke_university/rust_fundamentals/projects/p_3_control-flow",
+    "duke_university/rust_fundamentals/projects/p_4_shadowing",
+    "duke_university/rust_fundamentals/projects/p_5_while_loop",
+    "duke_university/rust_fundamentals/projects/p_6_for_loop", "duke_university/rust_fundamentals/projects/p_7_break_and_continue"]

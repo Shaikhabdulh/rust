@@ -7,7 +7,14 @@ name = "P_1_hello_cargo"
 version = "0.1.0"
 
 [[package]]
-name = "hello_cargo"
+name = "P_2_guessing_game"
+version = "0.1.0"
+dependencies = [
+ "rand",
+]
+
+[[package]]
+name = "P_3_variables"
 version = "0.1.0"
 
 [[package]]
@@ -32,6 +39,34 @@ name = "libc"
 version = "0.2.182"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6800badb6cb2082ffd7b6a67e6125bb39f18782f793520caee8cb8846be06112"
+
+[[package]]
+name = "p_1_hello_world"
+version = "0.1.0"
+
+[[package]]
+name = "p_2_variables"
+version = "0.1.0"
+
+[[package]]
+name = "p_3_control-flow"
+version = "0.1.0"
+
+[[package]]
+name = "p_4_shadowing"
+version = "0.1.0"
+
+[[package]]
+name = "p_5_while_loop"
+version = "0.1.0"
+
+[[package]]
+name = "p_6_for_loop"
+version = "0.1.0"
+
+[[package]]
+name = "p_7_break_and_continue"
+version = "0.1.0"
 
 [[package]]
 name = "ppv-lite86"
